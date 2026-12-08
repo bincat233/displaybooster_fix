@@ -1,0 +1,19 @@
+# 构建产物
+out/
+out.bak.*/
+*.apk
+*.apk-
+
+# 签名密钥：绝不入库
+*.keystore
+*.jks
+signing.properties
+
+# 排查过程留下的东西（反编译产物、截图、样本 APK），太大，不入库
+probe/
+DisplayBooster.apk
+
+# 编辑器 / 系统
+.idea/
+*.iml
+.DS_Store

@@ -1,0 +1,8 @@
+name=DisplayBooster SetFps
+description=面向 Sun_Dream 的 Xperia 1 V Android 17 移植包：给 disp_panel_conf 的 PanelMode 补 set_fps，修复游戏增强器 120Hz 失效
+author=bear
+version=1.0
+minApiVersion=102
+targetApiVersion=102
+autoHotReload=true
+staticScope=false
