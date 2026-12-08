@@ -16,11 +16,10 @@ LSPosed 模块，跑在 `com.sonymobile.displaybooster` 自己的进程里，hoo
 
 ## 编译
 
-签名密钥不在仓库里。先自己生成一把：
+签名密钥不在仓库里。先生成一把，放仓库外，路径随意：
 
 ```bash
-mkdir -p ~/.config/displaybooster
-keytool -genkeypair -keystore ~/.config/displaybooster/signing.keystore -alias k \
+keytool -genkeypair -keystore ~/.android-keys/displaybooster-fix.keystore -alias k \
   -keyalg RSA -keysize 4096 -validity 10000 -dname CN=DisplayBoosterSetFps
 ```
 
@@ -30,6 +29,8 @@ keytool -genkeypair -keystore ~/.config/displaybooster/signing.keystore -alias k
 export KS_PASS='<你设的口令>'
 ./build.sh
 ```
+
+`build.sh` 默认找 `~/.android-keys/displaybooster-fix.keystore`。要换路径就 `export KS=<路径>`。
 
 需要 JDK 17+ 和 Android SDK（`android.jar` 37+，build-tools 里要有 `aapt2`/`d8`/`apksigner`/`zipalign`）。路径不一样就设 `ANDROID_JAR` 和 `BUILD_TOOLS`。成品在 `out/DisplayBoosterSetFps.apk`。
 

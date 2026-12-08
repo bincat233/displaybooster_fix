@@ -8,9 +8,9 @@ ANDROID_JAR="${ANDROID_JAR:-$HOME/Android/Sdk/platforms/android-37.0/android.jar
 BT="${BUILD_TOOLS:-$(ls -d ~/Android/Sdk/build-tools/* /opt/android-sdk/build-tools/* 2>/dev/null | sort -V | tail -1)}"
 OUT=out
 
-# 签名：key 不入库。默认读仓库外的 ~/.config/displaybooster/signing.keystore，
+# 签名：key 不入库。默认读 ~/.android-keys/displaybooster-fix.keystore，
 # 或用 KS / KS_PASS / KS_ALIAS / KS_KEY_PASS 环境变量覆盖。
-KS="${KS:-$HOME/.config/displaybooster/signing.keystore}"
+KS="${KS:-$HOME/.android-keys/displaybooster-fix.keystore}"
 KS_PASS="${KS_PASS:-}"
 KS_ALIAS="${KS_ALIAS:-k}"
 KS_KEY_PASS="${KS_KEY_PASS:-$KS_PASS}"
